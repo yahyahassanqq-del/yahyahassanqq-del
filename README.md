@@ -4,8 +4,8 @@ I study Computer Science at Moi University and build projects around mobile deve
 
 ## Selected projects
 
-- **STUMP / Zenith Tracker** — An offline-first Android finance tracker. Flutter and SQLite underpin manual entries, rule-based M-Pesa SMS import, budgets, savings goals, and spending analytics. I use fabricated transactions in public examples.
-- **[Chef System](https://github.com/yahyahassanqq-del/chef-system)** — A Python and SQLite engineering workflow that tracks tasks and ties acceptance decisions to test and review evidence. The offline preview includes a runnable test suite and synthetic examples.
-- **ForgeFlowFX** — An offline foreign-exchange research project focused on repeatable historical replay, transaction costs, and strategy comparisons. Research runs use historical data and keep broker orders disabled.
+- **[STUMP / Zenith Tracker](projects/stump-analytics)** — Offline-first Android finance tracker built with Flutter and SQLite. Explore the standalone Dart analytics module and its tests with fabricated transactions.
+- **[Chef System](https://github.com/yahyahassanqq-del/chef-system)** — Python and SQLite framework that tracks engineering tasks and ties acceptance decisions to test and review evidence. The engineering preview includes an offline CLI, tests, and synthetic examples.
+- **[ForgeFlowFX](projects/forgeflowfx)** — Offline foreign-exchange research project focused on repeatable historical replay, transaction costs, and strategy comparisons.
 
-**Tools I use** — Python, Dart, Flutter, SQLite, pandas, SQL, Excel, and Git.
+I work with Python, Dart, Flutter, SQLite, pandas, SQL, Excel, and Git.
